@@ -1,3 +1,8 @@
 :host {
-    display: flex;
+  display: flex;
+  flex-wrap: wrap;   /* permite quebrar linha */
+  justify-content: center; /* centraliza na horizontal */
+  align-items: center;     /* centraliza na vertical */
+  gap: 20px;               /* espaço entre os cards */
+  min-height: 100vh;       /* ocupa altura toda pra centralizar verticalmente */
 }
