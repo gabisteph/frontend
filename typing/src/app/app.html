@@ -1,0 +1,24 @@
+<div class="container">
+  <div class="columns is-centered">
+    <div class="box column is-one-third">
+      <h1 class="title has-text-centered">Typing Challenge</h1>
+
+      <p class="has-text-centered">
+        <p class="has-text-centered is-size-4">
+          @for (letter of randomText.split(''); track $index) {
+            <span [class]="compare(letter, enteredText[$index])">
+              {{letter}}
+            </span>
+          }
+        </p>       
+      <div class="field has-text-centered">
+        <input class="input" (input)="onInput($event.target.value)" type="text" style="width: auto;">
+      </div>
+      @if (randomText === enteredText){
+        <div class="box has-text-centered">
+          <h1 class="title">Success!</h1>
+        </div>
+      }
+    </div>
+  </div>
+</div>
